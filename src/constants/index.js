@@ -29,9 +29,9 @@ export const navLinks = [{
         link: "#skills",
     },
     {
-        name: "Testimonials",
-        link: "#testimonials",
-    },
+        name: "Contact",
+        link: "#contact"
+    }
 ];
 
 export const logoIconsList = [{
@@ -141,54 +141,82 @@ export const techStackIcons = [{
 ];
 
 export const expCards = [{
-        review: "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-        imgPath: "/images/exp1.png",
-        logoPath: "/images/logo1.png",
-        title: "Frontend Developer",
-        date: "January 2023 - Present",
+        review: "Successfully developed the backend infrastructure for GyaanSetu, contributing to the team's Runner-Up achievement at Smart India Hackathon.",
+        imgPath: "/images/project2.png",
+        logoPath: "/images/sih-logo.svg",
+        title: "Backend Developer - GyaanSetu (SIH 2024)",
+        date: "September 2024 - October 2024",
+        link: "https://github.com/Satyam296/gyaansetu",
         responsibilities: [
-            "Developed and maintained user-facing features for the Hostinger website.",
-            "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-            "Optimized web applications for maximum speed and scalability.",
+            "Developed and managed the complete backend architecture for GyaanSetu educational platform.",
+            "Implemented scalable APIs and database solutions to handle educational content delivery.",
+            "Collaborated with a team of 6 developers to create an innovative learning solution.",
+            "Achieved Runner-Up position in Smart India Hackathon 2024.",
+            "Integrated real-time features for seamless user experience and data synchronization.",
         ],
     },
     {
-        review: "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-        imgPath: "/images/exp2.png",
-        logoPath: "/images/logo2.png",
-        title: "Full Stack Developer",
-        date: "June 2020 - December 2023",
+        review: "Delivered a complete web application with QR-based loyalty system that significantly increased customer retention for Samir Salon.",
+        imgPath: "/images/project1.png",
+        logoPath: "/images/salon-logo.svg",
+        title: "Full Stack Developer - Samir Salon (Freelance)",
+        date: "July 2024 - August 2024",
+        link: "https://samirsalon.in/",
         responsibilities: [
-            "Led the development of Docker's web applications, focusing on scalability.",
-            "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-            "Contributed to open-source projects that were used with the Docker ecosystem.",
+            "Delivered a complete web application for Samir Salon with unique QR-based loyalty system.",
+            "Implemented QR code generation for customer identification and automated rewards tracking.",
+            "Increased loyal customer retention through innovative loyalty point management system.",
+            "Received positive client feedback with visible growth in repeat customers and engagement.",
+            "Managed end-to-end development from requirements gathering to deployment and maintenance.",
         ],
     },
     {
-        review: "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-        imgPath: "/images/exp3.png",
-        logoPath: "/images/logo3.png",
-        title: "React Native Developer",
-        date: "March 2019 - May 2020",
+        review: "Created an intuitive and responsive frontend for GyaanSetu, helping the team secure 2nd Runner-Up position at MIET Hackathon.",
+        imgPath: "/images/project2.png",
+        logoPath: "/images/miet-logo.svg",
+        title: "Frontend Developer - GyaanSetu (MIET Hackathon)",
+        date: "March 2024",
+        link: "https://github.com/Satyam296/gyaansetu",
         responsibilities: [
-            "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-            "Improved app performance and user experience through code optimization and testing.",
-            "Coordinated with the product team to implement features based on feedback.",
+            "Designed and developed the complete frontend interface for GyaanSetu educational platform.",
+            "Created responsive and intuitive UI/UX for enhanced user engagement and accessibility.",
+            "Implemented modern frontend frameworks and best practices for optimal performance.",
+            "Secured 2nd Runner-Up position at MIET Hackathon with the team.",
+            "Collaborated with backend team for seamless API integration and data flow.",
+        ],
+    },
+    {
+        review: "Managed Docker containerization and DevOps processes, contributing to 2nd Runner-Up achievement at AzinHack USAR Hackathon.",
+        imgPath: "/images/project2.png",
+        logoPath: "/images/usar-logo.svg",
+        title: "DevOps Engineer - AzinHack (USAR Hackathon)",
+        date: "January 2024",
+        link: "https://github.com/Satyam296/azinhack-project",
+        responsibilities: [
+            "Managed complete Docker containerization for the hackathon project infrastructure.",
+            "Set up CI/CD pipelines for automated deployment, testing, and version control.",
+            "Implemented microservices architecture using Docker Compose for scalability.",
+            "Achieved 2nd Runner-Up position at AzinHack, USAR with the development team.",
+            "Optimized deployment processes reducing deployment time by 60% and improving reliability.",
         ],
     },
 ];
 
 export const expLogos = [{
-        name: "logo1",
-        imgPath: "/images/logo1.png",
+        name: "sih-logo",
+        imgPath: "/images/sih-logo.svg",
     },
     {
-        name: "logo2",
-        imgPath: "/images/logo2.png",
+        name: "salon-logo",
+        imgPath: "/images/salon-logo.svg",
     },
     {
-        name: "logo3",
-        imgPath: "/images/logo3.png",
+        name: "miet-logo",
+        imgPath: "/images/miet-logo.svg",
+    },
+    {
+        name: "usar-logo",
+        imgPath: "/images/usar-logo.svg",
     },
 ];
 
@@ -231,19 +259,13 @@ export const testimonials = [{
 ];
 
 export const socialImgs = [{
-        name: "insta",
-        imgPath: "/images/insta.png",
-    },
-    {
-        name: "fb",
-        imgPath: "/images/fb.png",
-    },
-    {
         name: "x",
         imgPath: "/images/x.png",
+        link: "https://x.com/satyam296",
     },
     {
         name: "linkedin",
         imgPath: "/images/linkedin.png",
+        link: "https://www.linkedin.com/in/satyam-chhetri-010447318/",
     },
 ];

@@ -1,0 +1,61 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="azinBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4d1a1a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#azinBg)"/>
+  
+  <!-- Header -->
+  <rect x="50" y="40" width="200" height="40" rx="8" fill="#EF4444" opacity="0.9"/>
+  <text x="150" y="67" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">AZINHACK USAR</text>
+  
+  <!-- Title -->
+  <text x="50" y="130" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="white">Docker DevOps</text>
+  <text x="50" y="165" font-family="Arial, sans-serif" font-size="20" fill="#EF4444">Containerization & CI/CD</text>
+  
+  <!-- Docker visualization -->
+  <g transform="translate(520, 120)">
+    <!-- Container 1 -->
+    <rect x="0" y="0" width="100" height="80" rx="8" fill="#2563EB" opacity="0.6" stroke="#60A5FA" stroke-width="2"/>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Container</text>
+    
+    <!-- Container 2 -->
+    <rect x="120" y="0" width="100" height="80" rx="8" fill="#2563EB" opacity="0.6" stroke="#60A5FA" stroke-width="2"/>
+    <text x="170" y="45" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Container</text>
+    
+    <!-- Container 3 -->
+    <rect x="60" y="100" width="100" height="80" rx="8" fill="#2563EB" opacity="0.6" stroke="#60A5FA" stroke-width="2"/>
+    <text x="110" y="145" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Container</text>
+    
+    <!-- Docker whale -->
+    <text x="110" y="230" font-family="Arial, sans-serif" font-size="40" text-anchor="middle">🐳</text>
+    <text x="110" y="260" font-family="Arial, sans-serif" font-size="14" fill="#60A5FA" text-anchor="middle">Docker</text>
+  </g>
+  
+  <!-- Feature boxes -->
+  <rect x="50" y="220" width="420" height="150" rx="12" fill="#3a2d2d" opacity="0.6"/>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#EF4444">DevOps Implementation</text>
+  <text x="70" y="285" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">✓ Docker Containerization</text>
+  <text x="70" y="310" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">✓ CI/CD Pipeline Setup</text>
+  <text x="70" y="335" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">✓ Microservices Architecture</text>
+  <text x="70" y="360" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">✓ 60% Faster Deployment</text>
+  
+  <!-- Achievement -->
+  <rect x="50" y="400" width="420" height="90" rx="12" fill="#3a2d2d" opacity="0.6"/>
+  <text x="70" y="435" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#EF4444">Achievement</text>
+  <text x="70" y="465" font-family="Arial, sans-serif" font-size="16" fill="#a0a0a0">🥈 2nd Runner-Up</text>
+  <text x="70" y="485" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">AzinHack USAR 2024</text>
+  
+  <!-- Tech badges -->
+  <text x="50" y="545" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#a0a0a0">Tools:</text>
+  <rect x="110" y="525" width="90" height="30" rx="6" fill="#5a4d4d" opacity="0.8"/>
+  <text x="155" y="545" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Docker</text>
+  
+  <rect x="210" y="525" width="110" height="30" rx="6" fill="#5a4d4d" opacity="0.8"/>
+  <text x="265" y="545" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Compose</text>
+  
+  <rect x="330" y="525" width="90" height="30" rx="6" fill="#5a4d4d" opacity="0.8"/>
+  <text x="375" y="545" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">CI/CD</text>
+</svg>

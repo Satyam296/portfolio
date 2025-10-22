@@ -105,9 +105,15 @@ const Experience = () => {
               <div key={card.title} className="exp-card-wrapper">
                 <div className="xl:w-2/6">
                   <GlowCard card={card}>
-                    <div>
-                      <img src={card.imgPath} alt="exp-img" />
-                    </div>
+                    {card.link ? (
+                      <a href={card.link} target="_blank" rel="noopener noreferrer" className="block cursor-pointer hover:opacity-90 transition-opacity">
+                        <img src={card.imgPath} alt="exp-img" />
+                      </a>
+                    ) : (
+                      <div>
+                        <img src={card.imgPath} alt="exp-img" />
+                      </div>
+                    )}
                   </GlowCard>
                 </div>
                 <div className="xl:w-4/6">
@@ -125,6 +131,16 @@ const Experience = () => {
                         <p className="my-5 text-white-50">
                           🗓️&nbsp;{card.date}
                         </p>
+                        {card.link && (
+                          <a 
+                            href={card.link} 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="inline-block mb-5 px-6 py-2 bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold rounded-lg hover:from-blue-600 hover:to-purple-700 transition-all duration-300 shadow-lg hover:shadow-xl"
+                          >
+                            🔗 View Live Demo
+                          </a>
+                        )}
                         <p className="text-[#839CB5] italic">
                           Responsibilities
                         </p>

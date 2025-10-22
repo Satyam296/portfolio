@@ -38,29 +38,32 @@ const ShowcaseSection = () => {
         <div className="showcaselayout">
             {/* Left */}
             <div className="first-project-wrapper" ref={project1Ref}>
-                <div className="image-wrapper">
-                    <img src="/images/project1.png" alt="Ryde" />
-                </div>
-                <div className="text-counter">
-                    <h2>On-Demand Rides Made Simple with a Powerful, User-Friendly App called Ryde</h2>
-                    <p className="text-white-50 md:text-xl">
-                        An app built with React Native , Expo & TailwindCSS for a fast , use-friendly experience.
-                    </p>
-                </div>
-            </div>
+  <a href="https://samirsalon.in/" target="_blank" rel="noopener noreferrer" className="block">
+    <div className="image-wrapper">
+      <img src="/images/project1.png" alt="LoyaLink" />
+    </div>
+    <div className="text-counter">
+      <h2>Empowering Local Salons with LoyaLink</h2>
+      <p className="text-white-50 md:text-xl">
+        A modern loyalty and booking platform built using React, Next.js & TailwindCSS — successfully deployed and sold to a salon based in Thane, helping them boost client retention and digital presence.
+      </p>
+    </div>
+  </a>
+</div>
+
             {/* Right */}
-            <div className="project-list-wrapper overflow-hidden">
+              <div className="project-list-wrapper overflow-hidden">
                 <div className="project" ref={project2Ref}>
                     <div className="image-wrapper bg-[#ffefdb]">
-                        <img src="/images/project2.png" alt="Library Management Platform"/>
+                        <img src="/images/project2.png" alt="GyaanSetu Virtual Classroom"/>
                     </div>
-                    <h2>Library Management Platform</h2>
+                    <h2>GyaanSetu Virtual Classroom</h2>
                 </div>
                 <div className="project" ref={project3Ref}>
                     <div className="image-wrapper bg-[#ffe7db]">
                         <img src="/images/project3.png" alt="YC Directory"/>
                     </div>
-                    <h2>YC Directory - A Startup Showcase App</h2>
+                    <h2>Brainly – An AI Powered Smart Link Assistant</h2>
                 </div>
             </div>
         </div>

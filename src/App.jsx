@@ -15,11 +15,9 @@ const App = () => {
       <NavBars/> 
       <Hero/>
       <ShowcaseSection/>
-      <LogoSection />
       <FeatureCards />
       <ExperienceSection/>
       <TechStack/> 
-      <Testimonials/>
       <Contact/>
       <Footer/>
     </>
